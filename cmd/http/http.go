@@ -77,7 +77,7 @@ func NewCmdHttp() *cobra.Command {
 					return err
 				}
 
-				cmd.Println(string(b), "\n")
+				cmd.Print(string(b), "\n\n")
 			}
 
 			resp, err := mixin.GetClient().Do(req)

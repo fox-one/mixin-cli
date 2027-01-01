@@ -68,7 +68,7 @@ func NewCmdSign() *cobra.Command {
 					return err
 				}
 
-				cmd.Println(string(b), "\n")
+				cmd.Print(string(b), "\n\n")
 			}
 
 			sig := mixin.SignRequest(req)

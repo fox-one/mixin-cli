@@ -33,6 +33,8 @@ var (
 )
 
 func main() {
+	mixin.GetRestyClient().SetHeader("User-Agent", "mixin-cli/"+version)
+
 	ctx := context.Background()
 	s := &session.Session{Version: version}
 	ctx = session.With(ctx, s)
